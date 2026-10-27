@@ -1,5 +1,11 @@
 # QuickAssist
 
+[![Latest release](https://img.shields.io/github/v/release/Terrorskull/QuickAssist)](https://github.com/Terrorskull/QuickAssist/releases/latest)
+[![Retail](https://img.shields.io/badge/WoW-Retail%2012.x-blueviolet)](https://www.curseforge.com/wow/addons/quickassist)
+[![WoW Forever](https://img.shields.io/badge/WoW-Forever-green)](https://www.curseforge.com/wow/addons/quickassist)
+[![Downloads](https://cf.way2muchnoise.eu/1743813.svg)](https://www.curseforge.com/wow/addons/quickassist)
+[![Last updated](https://img.shields.io/github/last-commit/Terrorskull/QuickAssist)](https://github.com/Terrorskull/QuickAssist/commits/main)
+
 A small World of Warcraft addon for WoW retail and WoW Forever. Remember a friendly player with one key, then assist their target with another.
 
 It replaces the usual `/assist <name>` macro: no macro to edit when the player you follow changes, just target them and press a key.
