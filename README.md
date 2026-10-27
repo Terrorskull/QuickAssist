@@ -16,7 +16,7 @@ It replaces the usual `/assist <name>` macro: no macro to edit when the player y
 
 ## Install
 
-1. Download `QuickAssist-v1.4.0.zip` from the [latest release](https://github.com/Terrorskull/QuickAssist/releases/latest).
+1. Download `QuickAssist-v1.4.1.zip` from the [latest release](https://github.com/Terrorskull/QuickAssist/releases/latest).
 2. Unzip it into your `Interface/AddOns` folder (inside `_retail_` for WoW retail, or your WoW Forever install), so you end up with `AddOns/QuickAssist/QuickAssist.toc`.
 3. If the game is already running, type `/reload`. A restart isn't needed.
 
@@ -43,7 +43,7 @@ Slash commands (`/qa` works in place of `/quickassist`):
 
 ## Compatibility
 
-Tested on WoW retail (interface `120000`) and WoW Forever (interface `16001`), including assisting players from other realms on WoW retail. It has not been tested on other clients.
+Tested on WoW retail (interface `120105`) and WoW Forever (interface `16001`), including assisting players from other realms on WoW retail. It has not been tested on other clients.
 
 ## Credits and license
 

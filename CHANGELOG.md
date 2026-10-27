@@ -2,6 +2,10 @@
 
 QuickAssist is based on SimpleAssist 4.01 by Schnoggo. Newest first.
 
+## 1.4.1 (2026-10-26)
+- QuickAssist is now marked as compatible with the latest WoW retail patch, so it no longer shows as out of date.
+- QuickAssist now has an icon in the AddOns list on retail.
+
 ## 1.4.0 (2026-10-19)
 - QuickAssist now remembers who you were assisting when you reload the UI or log back in. Each character remembers their own player.
 - When you log in or reload with a player still set to assist, QuickAssist now says so in chat.
