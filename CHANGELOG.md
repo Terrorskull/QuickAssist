@@ -2,6 +2,9 @@
 
 QuickAssist is based on SimpleAssist 4.01 by Schnoggo. Newest first.
 
+## 1.4.2 (2026-12-29)
+- QuickAssist is now marked as compatible with the latest WoW retail patch, so it no longer shows as out of date.
+
 ## 1.4.1 (2026-10-26)
 - QuickAssist is now marked as compatible with the latest WoW retail patch, so it no longer shows as out of date.
 - QuickAssist now has an icon in the AddOns list on retail.
